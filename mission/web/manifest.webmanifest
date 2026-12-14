@@ -1,0 +1,9 @@
+{
+  "name": "Mission control",
+  "short_name": "Mission",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#17191d",
+  "theme_color": "#17191d",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

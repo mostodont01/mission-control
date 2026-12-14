@@ -1,0 +1,26 @@
+[project]
+name = "mission-control"
+version = "0.1.0"
+description = "One page for every project and machine: status, CI, git, backups, services, usage."
+readme = "README.md"
+authors = [{ name = "mostodont01" }]
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+mission = "mission.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+module-name = "mission"
+
+[dependency-groups]
+dev = ["pytest>=9.2.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
